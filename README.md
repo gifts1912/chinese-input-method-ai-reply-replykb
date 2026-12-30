@@ -31,6 +31,12 @@ sudo apt install ./fcitx5-replykb_0.1.2_amd64.deb
 
 ![Mac 版智能联想、英文补全和回复示例](assets/typing.webp)
 
+## 安装指南与常见问题
+
+[Mac 五笔拼音混输](https://www.zhiyuanv.com/replykb-mac-pinyin-wubi.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao) · [Windows 切换和排查](https://www.zhiyuanv.com/replykb-windows-pinyin.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao) · [Ubuntu 选 IBus 还是 Fcitx5](https://www.zhiyuanv.com/replykb-ubuntu-chinese-input.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao)
+
+Mac 首次安装也可查看[发布者维护的 Homebrew Cask](https://github.com/gifts1912/homebrew-tap/blob/main/Casks/replykb.rb)，然后运行 `brew install --cask gifts1912/tap/replykb`。注销并重新登录后添加输入源。已经使用 DMG 安装的用户请沿用原安装方式。
+
 ## 隐私与价格
 
 基础输入免费。Mac 智能联想和回复建议为可选 Pro 功能，具体以[官网说明](https://www.zhiyuanv.com/replykb.html#pricing)为准。屏幕识别可单独关闭。使用云端 AI 时，当前输入和被选中的相关窗口文字或资料片段可能发给云端。不要在反馈中提供私人聊天、词库或密钥。

@@ -10,6 +10,14 @@
 
 The Windows and Ubuntu previews offer offline Pinyin and preset phrase shortcuts. Type `shoudao`, then press Tab for “收到了，谢谢。” (Got it, thanks). Space selects a regular Pinyin candidate and Esc cancels. These previews do not include cloud AI, screen recognition, personal memory or Wubi.
 
+## Setup guides and troubleshooting
+
+[Mac Wubi & Pinyin](https://www.zhiyuanv.com/en/replykb-mac-pinyin-wubi.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao) · [Windows TSF setup](https://www.zhiyuanv.com/en/replykb-windows-pinyin.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao) · [Ubuntu IBus vs. Fcitx5](https://www.zhiyuanv.com/en/replykb-ubuntu-chinese-input.html?utm_source=github&utm_medium=referral&utm_campaign=shaoqiao)
+
+For a new Mac installation, review the [publisher’s Homebrew cask](https://github.com/gifts1912/homebrew-tap/blob/main/Casks/replykb.rb) and run `brew install --cask gifts1912/tap/replykb`. Sign out and back in to add the input source. Keep using the DMG if you installed it manually.
+
+## Price and privacy
+
 Basic input is free. On Mac, cloud features may send the current draft, relevant text from the window and selected document excerpts to an AI provider. [Review pricing and privacy controls](https://www.zhiyuanv.com/en/replykb.html#pricing).
 
 This is the official product and download directory for a proprietary app. It contains documentation only.
